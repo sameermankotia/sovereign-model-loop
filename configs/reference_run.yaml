@@ -1,0 +1,23 @@
+# Table 2 — Reference SML Run: Full Configuration.
+# python -m sml.training.train_grpo --config configs/reference_run.yaml
+
+base_model: "Qwen/Qwen2.5-0.5B-Instruct"
+dataset_name: "gsm8k"
+dataset_config: "main"
+dataset_split: "train"
+output_dir: "outputs/qwen2.5-0.5b-grpo"
+log_path: "training_log.csv"
+
+group_size: 8            # G
+kl_beta: 0.04             # beta
+learning_rate: 5.0e-6
+max_grad_norm: 1.0
+log_interval: 10          # k
+total_steps: 600
+
+loss_type: "grpo"         # switch to "dr_grpo" for the Appendix C correction
+reward_weight_format: 0.3
+reward_weight_content: 0.7
+
+enable_hash_chain: false
+bf16: true
