@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Sovereign Model Loop: Reference Implementation"
+type: software
+authors:
+  - family-names: Mankotia
+    given-names: Sameer
+    affiliation: University of Idaho
+  - family-names: Rimal
+    given-names: Bhaskar P.
+    affiliation: University of Idaho
+license: MIT
+repository-code: "https://github.com/USERNAME/sovereign-model-loop"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.19175250
+    description: Archived reference run, logs, and figures
+preferred-citation:
+  type: article
+  title: "The Terminal Is Enough: Formalizing the Sovereign Model Loop for Fully Local Reinforcement Learning Fine-Tuning on Consumer Silicon"
+  authors:
+    - family-names: Mankotia
+      given-names: Sameer
+      affiliation: University of Idaho
+    - family-names: Rimal
+      given-names: Bhaskar P.
+      affiliation: University of Idaho
+  journal: "ACM Transactions on Intelligent Systems and Technology"
+  year: 2026
+  volume: 1
+  issue: 1
+  doi: "10.1145/XXXXXXX.XXXXXXX"

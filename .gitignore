@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Training artifacts (large / run-specific — not source)
+outputs/
+*.csv
+!tests/**/*.csv
+!examples/*.csv
+!logs/*.csv
+training_log*.csv
+*.chain.json
+wandb/
+
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+# Needed only to actually run sml/training/train_grpo.py (the v_O
+# Optimizer node). The observer, GNSI, RSL, reward, and integrity
+# modules do not import any of this.
+-r requirements.txt
+torch>=2.2
+transformers>=4.44
+trl>=0.12
+datasets>=2.19
+accelerate>=0.33
+pyyaml>=6.0
