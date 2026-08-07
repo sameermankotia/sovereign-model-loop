@@ -13,7 +13,6 @@ Reinforcement Learning Fine-Tuning on Consumer Silicon"*
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![Tests: 70 passing](https://img.shields.io/badge/tests-70%20passing-brightgreen.svg)](tests/)
 [![Paper](https://img.shields.io/badge/paper-ACM%20TIST%202026-b31b1b.svg)](https://doi.org/XXXXXXX.XXXXXXX)
-[![Archive](https://img.shields.io/badge/archive-Zenodo-1682D4.svg)](https://zenodo.org/records/19175250)
 
 </div>
 
