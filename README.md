@@ -150,7 +150,7 @@ sovereign-model-loop/
 │   ├── calibrate_gnsi.py    # Appendix B: per-run threshold calibration CLI
 │   └── verify_log_integrity.py # Section 7.3: hash-chain tamper verification CLI
 ├── configs/                 # Table 2 reference config + Dr. GRPO variant
-├── examples/                # Labeled synthetic sample log for immediate exploration
+├── logs/                    # log for 600 steps
 └── tests/                   # 70 unit tests, no torch/trl required
 ```
 
